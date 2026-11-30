@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "friendmarks",
+  "version": "${version}",
+  "name": "Friend Marks",
+  "description": "Метки с расстоянием в метрах. Видны всем с модом или только друзьям.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.friendmarks.FriendMarks"],
+    "client": ["dev.friendmarks.FriendMarksClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
